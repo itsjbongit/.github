@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a BTech student who is interested and curious about technology, not limited to, but especially software engineering and AI,ML.<br>Currently I'm building string fundamentals in DSA (CPP + C) and python.
+I'm a BTech student who is interested and curious about technology, not limited to, but especially software engineering and AI,ML.<br>Currently I'm building strong fundamentals in DSA (CPP + C) and python.
 
 
 ## 🌐 Socials:
